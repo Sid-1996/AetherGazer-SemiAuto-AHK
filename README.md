@@ -75,9 +75,9 @@ AutoHotkey v2 專案，用於《深空之眼》的半自動戰鬥、角色技能
    - F12：退出
 ## 📹 Demo Showcase / 示範影片
 
-Dailymotion:
+Vimeo:
 
-[https://www.dailymotion.com/video/xa9cyg0](https://www.dailymotion.com/video/xa9cyg0)
+[https://vimeo.com/1258163490](https://vimeo.com/1258163490)
 
 ---
 
